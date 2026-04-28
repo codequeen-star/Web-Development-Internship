@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Services - DevelopersHub</title>
+
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+
+<style>
+body {
+    font-family: 'Segoe UI', sans-serif;
+}
+/* NAVBAR */
+        .navbar {
+            background: rgba(0,0,0,0.9);
+        }
+        
+        /* Navbar Links Color & Hover Effect */
+        .navbar .navbar-brand {
+            color: #fff !important;
+        }
+        .navbar .nav-link {
+            color: #fff !important;
+            transition: color 0.3s ease-in-out;
+        }
+        /* Color jab mouse upar aaye ya page active ho */
+        .navbar .nav-link:hover, 
+        .navbar .nav-link.active {
+            color: #0d6efd !important; 
+        }
+
+
+/* HERO */
+.service-hero {
+    height:60vh;
+    background: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)),
+    url('https://images.unsplash.com/photo-1504384308090-c894fdcc538d');
+    background-size:cover;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    color:white;
+    text-align:center;
+}
+.service-hero h1 {
+    font-size:50px;
+}
+
+/* SECTION */
+section {
+    padding:80px 0;
+}
+
+/* SERVICE CARD */
+.service-box {
+    background:white;
+    border-radius:15px;
+    overflow:hidden;
+    box-shadow:0 10px 25px rgba(0,0,0,0.1);
+    transition:0.3s;
+    height:100%;
+}
+.service-box:hover {
+    transform:translateY(-10px);
+}
+.service-box img {
+    width:100%;
+    height:220px;
+    object-fit:cover;
+}
+.service-content {
+    padding:20px;
+}
+
+/* FOOTER */
+.footer {
+    background:#0b0f19;
+    color:#ccc;
+    padding:60px 0 20px;
+}
+.footer h5 {
+    color:white;
+}
+.footer a {
+    color:#ccc;
+    text-decoration:none;
+    display:block;
+    margin-bottom:8px;
+}
+.footer a:hover {
+    color:#0d6efd;
+}
+.footer-bottom {
+    border-top:1px solid #333;
+    margin-top:20px;
+    padding-top:15px;
+    text-align:center;
+}
+</style>
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar navbar-expand-lg fixed-top">
+    <div class="container">
+        <a class="navbar-brand text-white fw-bold" href="index.html">DevelopersHub Corporation</a>
+
+        <button class="navbar-toggler bg-white" type="button" data-bs-toggle="collapse" data-bs-target="#menu" aria-controls="menu" aria-expanded="false" aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+<div class="collapse navbar-collapse" id="menu">
+<ul class="navbar-nav ms-auto">
+    <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+    <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+    <li class="nav-item"><a class="nav-link active" href="services.html">Services</a></li>
+    <li class="nav-item"><a class="nav-link" href="portfolio.html">Portfolio</a></li>
+    <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+    <li class="nav-item"><a class="nav-link" href="booking.html">Booking</a></li>
+    <li class="nav-item"><a class="nav-link" href="blog.html">Blog</a></li>
+</ul>
+</div>
+
+</div>
+</nav>
+
+<!-- HERO -->
+<section class="service-hero">
+<div>
+    <h1>Our Professional Services</h1>
+    <p>Delivering high-quality digital solutions for modern businesses</p>
+</div>
+</section>
+
+<!-- SERVICES -->
+<section>
+<div class="container">
+<h2 class="text-center mb-5">What We Offer</h2>
+
+<div class="row g-4">
+
+<!-- SERVICE 1 -->
+<div class="col-md-4">
+<div class="service-box">
+<img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085">
+<div class="service-content">
+<h4>Web Development</h4>
+<p>
+We create responsive, fast, and modern websites using the latest technologies.
+Our solutions are optimized for performance and user experience.
+</p>
+</div>
+</div>
+</div>
+
+<!-- SERVICE 2 -->
+<div class="col-md-4">
+<div class="service-box">
+<img src="https://images.unsplash.com/photo-1677442136019-21780ecad995">
+<div class="service-content">
+<h4>Artificial Intelligence</h4>
+<p>
+We build smart AI systems including automation tools, chatbots, and data-driven
+solutions to improve business efficiency.
+</p>
+</div>
+</div>
+</div>
+
+<!-- SERVICE 3 -->
+<div class="col-md-4">
+<div class="service-box">
+<img src="https://images.unsplash.com/photo-1533750349088-cd871a92f312">
+<div class="service-content">
+<h4>Digital Marketing</h4>
+<p>
+Our marketing strategies include SEO, social media campaigns, and branding
+to help your business grow online.
+</p>
+</div>
+</div>
+</div>
+
+<!-- SERVICE 4 -->
+<div class="col-md-4">
+<div class="service-box">
+<img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71">
+<div class="service-content">
+<h4>UI/UX Design</h4>
+<p>
+We design user-friendly interfaces that enhance user engagement and
+deliver seamless digital experiences.
+</p>
+</div>
+</div>
+</div>
+
+<!-- SERVICE 5 -->
+<div class="col-md-4">
+<div class="service-box">
+<img src="https://images.unsplash.com/photo-1526378722484-bd91ca387e72">
+<div class="service-content">
+<h4>Cloud Solutions</h4>
+<p>
+We provide secure and scalable cloud-based systems to support your
+business infrastructure and growth.
+</p>
+</div>
+</div>
+</div>
+
+<!-- SERVICE 6 -->
+<div class="col-md-4">
+<div class="service-box">
+<img src="https://images.unsplash.com/photo-1519389950473-47ba0277781c">
+<div class="service-content">
+<h4>Software Development</h4>
+<p>
+Custom software solutions tailored to your business needs with high
+performance and reliability.
+</p>
+</div>
+</div>
+</div>
+
+</div>
+</div>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer">
+<div class="container">
+<div class="row">
+
+<div class="col-md-3">
+<h5>DevelopersHub</h5>
+<p>We build modern digital solutions to grow your business online.</p>
+</div>
+
+<div class="col-md-3">
+<h5>Quick Links</h5>
+<a href="index.html">Home</a>
+<a href="about.html">About </a>
+<a href="services.html">Services</a>
+<a href="portfolio.html">portfolio</a>
+<a href="contact.html">Contact</a>
+<a href="booking.html">Booking</a>
+<a href="blog.html">Blog</a>
+
+</div>
+
+<div class="col-md-3">
+<h5>Services</h5>
+<a href="#">Web Development</a>
+<a href="#">AI Solutions</a>
+<a href="#">Marketing</a>
+<a href="#">Post Production Services</a>
+<a href="#">Meeting Scheduler</a>
+</div>
+
+<div class="col-md-3">
+<h5>Contact</h5>
+<p>Email: hr@developershubcorp@gmail.com</p>
+<p>Phone: +447429732973</p>
+</div>
+
+</div>
+
+<div class="footer-bottom">
+<p>© 2026 DevelopersHub Corporation | All Rights Reserved</p>
+</div>
+</div>
+</footer>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>
